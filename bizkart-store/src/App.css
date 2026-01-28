@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: #f7faf7;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
